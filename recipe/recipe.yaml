@@ -1,5 +1,5 @@
 context:
-  version: "1.2.4"
+  version: "1.2.6"
 
 package:
   name: pantheon-gpu
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/p/pantheon-gpu/pantheon_gpu-${{ version }}.tar.gz
-  sha256: bc4202962bc15a54d9163729cad0c5ef954193f1506f88cbb9de3eb8363e9d57
+  sha256: 56a77b6356657b917279b647e896ac56c5d5f6ac41f4726af811bfea7c015577
 
 build:
   noarch: python
